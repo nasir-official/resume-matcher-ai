@@ -24,3 +24,6 @@ Generator uses a private `random.Random(seed)`, a fixed date window (2025-07-01 
 ## Layout
 `src/matcher/data_gen.py` (Week 1) · `taxonomy/` (W2) · `ranking/` (W3) · `api/` (W3) · `safety/` (W4)
 Outputs: `data/synthetic/{candidates,jobs,applications}.jsonl`
+
+## Status
+Week 1 bootstrap complete: seeded generator + 9 passing tests.
