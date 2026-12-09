@@ -1,0 +1,60 @@
+{"created_at":"2025-10-31T21:01:15Z","job_id":"J001","preferred_skills":["Git","PY"," postgres"],"required_skills":["docker containers","KUBERNETES","AWS"],"title":"DevOps Engineer"}
+{"created_at":"2025-09-04T21:10:59Z","job_id":"J002","preferred_skills":["FastAPI","Amazon Web Services"],"required_skills":["Python ","structured query language","github"],"title":"Senior Backend Engineer"}
+{"created_at":"2025-10-03T22:24:52Z","job_id":"J003","preferred_skills":["C++","Docker "," communication"],"required_skills":[" java","structured query language","Git","data analysis"],"title":"Senior Software Engineer"}
+{"created_at":"2025-10-28T13:02:12Z","job_id":"J004","preferred_skills":["pandas dataframe ","AWS","kube"],"required_skills":["python"," machine learning","sklearn"],"title":"Junior ML Engineer"}
+{"created_at":"2025-09-04T03:33:38Z","job_id":"J005","preferred_skills":["TS"," nodejs","Communication"],"required_skills":["javascript","REACTJS","GITHUB"],"title":"Frontend Engineer"}
+{"created_at":"2025-07-18T07:25:41Z","job_id":"J006","preferred_skills":["FASTAPI","Django","docker containers"," amazon web services"],"required_skills":["Py","Structured Query Language ","GitHub","communication skills"],"title":"Junior Backend Engineer"}
+{"created_at":"2025-07-18T02:12:30Z","job_id":"J007","preferred_skills":["TYPESCRIPT","Node.js","Communication"],"required_skills":["Java Script "," reactjs","Git"],"title":"Junior Frontend Engineer"}
+{"created_at":"2025-07-22T21:07:21Z","job_id":"J008","preferred_skills":["react.js","TypeScript","docker containers "," postgresql"],"required_skills":["JavaScript"," node","SQL"],"title":"Senior Full Stack Developer"}
+{"created_at":"2025-10-13T08:16:55Z","job_id":"J009","preferred_skills":["TYPESCRIPT","docker containers","psql "],"required_skills":["JAVASCRIPT"," node.js","structured query language"],"title":"Full Stack Developer"}
+{"created_at":"2025-08-14T05:32:28Z","job_id":"J010","preferred_skills":[" communication"," machine-learning"],"required_skills":["SQL","DATA ANALYTICS","PANDAS DATAFRAME"],"title":"Junior Data Analyst"}
+{"created_at":"2025-08-22T08:52:03Z","job_id":"J011","preferred_skills":["fastapi"," django rest framework","POSTGRES","DOCKER CONTAINERS","Amazon Web Services"],"required_skills":["Python ","sql","git version control","Communication "],"title":"Backend Engineer"}
+{"created_at":"2025-08-14T14:29:25Z","job_id":"J012","preferred_skills":[" node","communication skills"],"required_skills":[" javascript"," react.js","Git"],"title":"Senior Frontend Engineer"}
+{"created_at":"2025-10-23T21:51:20Z","job_id":"J013","preferred_skills":["GitHub","py","Postgres"],"required_skills":["Docker"," kubernetes","aws"],"title":"DevOps Engineer"}
+{"created_at":"2025-07-17T03:14:04Z","job_id":"J014","preferred_skills":["PYTHON3","communication","ML"],"required_skills":["structured query language","DATA ANALYTICS","Pandas "],"title":"Data Analyst"}
+{"created_at":"2025-11-27T21:00:42Z","job_id":"J015","preferred_skills":["TS","Docker"," postgresql"],"required_skills":["JavaScript","NODE","T-SQL"],"title":"Junior Full Stack Developer"}
+{"created_at":"2025-10-27T22:27:45Z","job_id":"J016","preferred_skills":["Git","Py ","postgresql"],"required_skills":["Docker","Kubernetes","Amazon Web Services"],"title":"DevOps Engineer"}
+{"created_at":"2025-11-14T20:56:57Z","job_id":"J017","preferred_skills":["py","communication skills","machine-learning"],"required_skills":["SQL","DATA ANALYSIS","PANDAS DATAFRAME"],"title":"Data Analyst"}
+{"created_at":"2025-09-21T02:59:33Z","job_id":"J018","preferred_skills":["TS"," communication"],"required_skills":["js","React "," github"],"title":"Senior Frontend Engineer"}
+{"created_at":"2025-11-08T17:50:08Z","job_id":"J019","preferred_skills":["Git ","python","PostgreSQL "],"required_skills":["DOCKER","k8s"," aws"],"title":"Senior DevOps Engineer"}
+{"created_at":"2025-10-14T03:16:11Z","job_id":"J020","preferred_skills":["DJANGO REST FRAMEWORK","postgresql","Docker"],"required_skills":[" python"," t-sql","GitHub","react.js"],"title":"Senior Backend Engineer"}
+{"created_at":"2025-10-24T05:14:42Z","job_id":"J021","preferred_skills":["Git "," python","Postgres "],"required_skills":[" docker containers","K8s","AWS "],"title":"DevOps Engineer"}
+{"created_at":"2025-11-16T05:17:06Z","job_id":"J022","preferred_skills":["c++","Docker "],"required_skills":["JAVA SE","SQL","git version control","AWS"],"title":"Junior Software Engineer"}
+{"created_at":"2025-09-05T18:26:35Z","job_id":"J023","preferred_skills":["pandas dataframe"," docker","AMAZON WEB SERVICES","K8s "],"required_skills":["Python ","ML","scikit-learn"],"title":"Junior ML Engineer"}
+{"created_at":"2025-08-27T09:23:41Z","job_id":"J024","preferred_skills":["TS ","Node.js","communication skills"],"required_skills":["JS ","React.js","Git"],"title":"Junior Frontend Engineer"}
+{"created_at":"2025-09-25T14:23:00Z","job_id":"J025","preferred_skills":["TypeScript","NodeJS "],"required_skills":["js","reactjs","git version control"],"title":"Senior Frontend Engineer"}
+{"created_at":"2025-09-15T14:08:50Z","job_id":"J026","preferred_skills":["TypeScript"],"required_skills":[" javascript","ReactJS","git version control"],"title":"Junior Frontend Engineer"}
+{"created_at":"2025-09-25T12:32:05Z","job_id":"J027","preferred_skills":["REACTJS","TS","DOCKER CONTAINERS","psql"],"required_skills":["java script","NodeJS","T-SQL"," django rest framework"],"title":"Full Stack Developer"}
+{"created_at":"2025-09-11T23:13:34Z","job_id":"J028","preferred_skills":["django rest framework","PSQL","AWS"],"required_skills":["python","T-SQL"," github","Java"],"title":"Junior Backend Engineer"}
+{"created_at":"2025-08-29T00:20:37Z","job_id":"J029","preferred_skills":["C++"],"required_skills":["Java SE"," structured query language","git"],"title":"Software Engineer"}
+{"created_at":"2025-09-20T00:05:29Z","job_id":"J030","preferred_skills":["ts","docker containers"],"required_skills":[" javascript","nodejs","SQL "],"title":"Full Stack Developer"}
+{"created_at":"2025-07-24T05:18:01Z","job_id":"J031","preferred_skills":["PYTHON"," communication skills"],"required_skills":["T-SQL","Data Analysis ","Pandas"],"title":"Senior Data Analyst"}
+{"created_at":"2025-09-08T03:00:25Z","job_id":"J032","preferred_skills":["git","PY"],"required_skills":["Docker ","K8s","AWS","JavaScript"],"title":"Junior DevOps Engineer"}
+{"created_at":"2025-11-11T15:55:40Z","job_id":"J033","preferred_skills":["DOCKER","Amazon Web Services "," k8s"],"required_skills":["python3","machine-learning","SKLEARN"],"title":"ML Engineer"}
+{"created_at":"2025-11-11T22:00:54Z","job_id":"J034","preferred_skills":["REACT"," docker","Postgres "],"required_skills":["Java Script"," node.js","t-sql"],"title":"Junior Full Stack Developer"}
+{"created_at":"2025-09-05T10:02:45Z","job_id":"J035","preferred_skills":["Python","PostgreSQL"],"required_skills":["Docker","k8s","AWS"],"title":"DevOps Engineer"}
+{"created_at":"2025-07-22T16:39:47Z","job_id":"J036","preferred_skills":["node.js"," communication"],"required_skills":["javascript"," reactjs","GIT"],"title":"Frontend Engineer"}
+{"created_at":"2025-08-08T20:10:53Z","job_id":"J037","preferred_skills":["Fast API","django rest framework ","PostgreSQL","AWS"],"required_skills":["Python","t-sql","GIT"],"title":"Backend Engineer"}
+{"created_at":"2025-08-03T08:31:20Z","job_id":"J038","preferred_skills":[" pandas","DOCKER"," amazon web services"],"required_skills":["py","machine-learning","scikit-learn","Data Analytics "],"title":"Junior ML Engineer"}
+{"created_at":"2025-09-29T11:15:33Z","job_id":"J039","preferred_skills":["python3","communication"," ml"],"required_skills":["SQL"," data analysis","pandas dataframe"],"title":"Junior Data Analyst"}
+{"created_at":"2025-09-22T02:26:45Z","job_id":"J040","preferred_skills":["Fast API"," django","docker containers","aws"],"required_skills":["python","T-SQL","GITHUB","Communication"],"title":"Backend Engineer"}
+{"created_at":"2025-08-02T18:18:25Z","job_id":"J041","preferred_skills":["ts"," nodejs"],"required_skills":["JavaScript ","React ","Git"],"title":"Frontend Engineer"}
+{"created_at":"2025-09-16T17:13:57Z","job_id":"J042","preferred_skills":["github","Python "],"required_skills":[" docker containers","kube"," amazon web services","DATA ANALYTICS"],"title":"DevOps Engineer"}
+{"created_at":"2025-10-05T17:28:36Z","job_id":"J043","preferred_skills":["py","Communication"],"required_skills":["structured query language"," data analysis","PANDAS DATAFRAME","ReactJS"],"title":"Data Analyst"}
+{"created_at":"2025-10-04T04:43:56Z","job_id":"J044","preferred_skills":[" c++"," docker","communication skills "],"required_skills":["Java SE","T-SQL","git version control"],"title":"Senior Software Engineer"}
+{"created_at":"2025-08-28T20:17:24Z","job_id":"J045","preferred_skills":[" cpp","Docker","communication skills"],"required_skills":[" java","T-SQL","GitHub"],"title":"Software Engineer"}
+{"created_at":"2025-08-21T03:29:27Z","job_id":"J046","preferred_skills":["pandas dataframe ","docker","AWS","K8s "],"required_skills":["python3","ML","Scikit Learn "],"title":"Senior ML Engineer"}
+{"created_at":"2025-09-22T03:18:54Z","job_id":"J047","preferred_skills":["C++","Docker","communication skills"],"required_skills":["Java SE ","T-SQL ","Git"],"title":"Senior Software Engineer"}
+{"created_at":"2025-09-21T00:52:01Z","job_id":"J048","preferred_skills":["Fast API","Django ","Postgres","docker containers "," aws"],"required_skills":["Py","T-SQL ","Git"],"title":"Senior Backend Engineer"}
+{"created_at":"2025-09-09T13:15:38Z","job_id":"J049","preferred_skills":["FastAPI ","django rest framework","Postgres","DOCKER CONTAINERS","AWS"],"required_skills":["PYTHON3","T-SQL","Git"],"title":"Senior Backend Engineer"}
+{"created_at":"2025-09-21T22:27:27Z","job_id":"J050","preferred_skills":["CPP"," docker containers","communication skills"],"required_skills":["Java ","SQL","GitHub"," ml"],"title":"Senior Software Engineer"}
+{"created_at":"2025-08-06T05:20:04Z","job_id":"J051","preferred_skills":["pandas dataframe","Amazon Web Services","kube"],"required_skills":[" py","Machine Learning"," scikit learn"],"title":"ML Engineer"}
+{"created_at":"2025-08-31T21:01:53Z","job_id":"J052","preferred_skills":["FastAPI "," django","postgresql","DOCKER","AWS"],"required_skills":["Python"," sql","GitHub "],"title":"Senior Backend Engineer"}
+{"created_at":"2025-07-08T04:26:59Z","job_id":"J053","preferred_skills":["cpp","Docker","Communication"],"required_skills":["JAVA","T-SQL","Git "],"title":"Software Engineer"}
+{"created_at":"2025-09-18T00:47:21Z","job_id":"J054","preferred_skills":["Py","Communication","machine-learning"],"required_skills":["T-SQL"," data analysis","PANDAS","TypeScript"],"title":"Junior Data Analyst"}
+{"created_at":"2025-09-02T22:35:00Z","job_id":"J055","preferred_skills":["C++"," docker containers"],"required_skills":["Java SE","STRUCTURED QUERY LANGUAGE","GITHUB","typescript"],"title":"Senior Software Engineer"}
+{"created_at":"2025-07-22T22:26:16Z","job_id":"J056","preferred_skills":["Python ","communication skills","ML "],"required_skills":["T-SQL"," data analytics","Pandas "],"title":"Data Analyst"}
+{"created_at":"2025-11-08T09:52:34Z","job_id":"J057","preferred_skills":["Fast API","PostgreSQL"," aws"],"required_skills":["Python "," structured query language","GitHub"],"title":"Senior Backend Engineer"}
+{"created_at":"2025-07-18T12:35:49Z","job_id":"J058","preferred_skills":["python3","ml"],"required_skills":["SQL ","DATA ANALYSIS","pandas dataframe"],"title":"Junior Data Analyst"}
+{"created_at":"2025-11-17T07:15:40Z","job_id":"J059","preferred_skills":["TypeScript ","docker containers"],"required_skills":["js","NodeJS","T-SQL"],"title":"Junior Full Stack Developer"}
+{"created_at":"2025-11-02T14:02:16Z","job_id":"J060","preferred_skills":["GITHUB","Py ","Postgres"],"required_skills":["Docker","K8s","aws"],"title":"Senior DevOps Engineer"}
