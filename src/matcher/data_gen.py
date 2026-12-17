@@ -22,8 +22,9 @@ N_JOBS = 60
 N_APPLICATIONS = 1200
 
 # Six-month window (184 days). Fixed so output never depends on "today".
-WINDOW_START = datetime(2025, 7, 1, 0, 0, 0)
-WINDOW_END = datetime(2025, 12, 31, 23, 59, 59)
+WINDOW_START = datetime(2026, 1, 1, 0, 0, 0)
+WINDOW_END = datetime(2026, 6, 30, 23, 59, 59)
+JOB_WINDOW_END = datetime(2026, 6, 15, 23, 59, 59)
 
 CITIES = ("Lahore", "Karachi", "Islamabad", "Rawalpindi", "Peshawar",
           "Faisalabad", "Multan", "Gilgit", "Quetta", "Remote")
@@ -133,7 +134,8 @@ def generate_jobs(rng: random.Random, n: int = N_JOBS) -> list[dict]:
             if extra not in req_l and extra not in pref:
                 req_l.append(extra)
         pref_l = [p for p in pref if rng.random() < 0.8]
-        created = WINDOW_START + timedelta(seconds=rng.randrange(0, 150 * 86400))
+        job_window_seconds = int((JOB_WINDOW_END - WINDOW_START).total_seconds())
+        created = WINDOW_START + timedelta(seconds=rng.randrange(0, job_window_seconds + 1))
         jobs.append({
             "job_id": f"J{i:03d}",
             "title": prefix + base_title,
@@ -178,14 +180,35 @@ def generate_dataset(seed: int = 42) -> dict[str, list[dict]]:
     rng = random.Random(seed)
     candidates, truth = generate_candidates(rng)
     jobs = generate_jobs(rng)
-    applications = generate_applications(rng, candidates, jobs, truth)
+    outcomes = generate_applications(rng, candidates, jobs, truth)
     public_jobs = [{k: v for k, v in j.items() if not k.startswith("_")} for j in jobs]
-    return {"candidates": candidates, "jobs": public_jobs, "applications": applications}
+    ds = {"candidates": candidates, "jobs": public_jobs, "outcomes": outcomes}
+    validate(ds)
+    return ds
 
 
 def to_jsonl(records: list[dict]) -> str:
     return "".join(json.dumps(r, sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n"
                    for r in records)
+
+
+def validate(ds: dict[str, list[dict]]) -> None:
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    created_by_job = {}
+    for job in ds["jobs"]:
+        created = datetime.strptime(job["created_at"], fmt)
+        if not (WINDOW_START <= created <= JOB_WINDOW_END):
+            raise ValueError(f"job created_at outside window: {job['created_at']}")
+        created_by_job[job["job_id"]] = created
+    for application in ds["outcomes"]:
+        applied = datetime.strptime(application["applied_at"], fmt)
+        if not (WINDOW_START <= applied <= WINDOW_END):
+            raise ValueError(f"applied_at outside window: {application['applied_at']}")
+        if applied < created_by_job[application["job_id"]]:
+            raise ValueError(
+                f"applied_at precedes job creation: "
+                f"{application['candidate_id']}/{application['job_id']}"
+            )
 
 
 def write_dataset(out_dir: str | Path, seed: int = 42) -> dict[str, Path]:
