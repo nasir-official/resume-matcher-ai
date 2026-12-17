@@ -1,8 +1,11 @@
 import hashlib
+import json
 import re
 from datetime import datetime
+from pathlib import Path
 
-from matcher.data_gen import (N_APPLICATIONS, N_CANDIDATES, N_JOBS, SKILLS,
+from matcher.data_gen import (JOB_WINDOW_END, N_APPLICATIONS, N_CANDIDATES, N_JOBS, SKILLS,
+                              WINDOW_END, WINDOW_START,
                               generate_dataset, to_jsonl, write_dataset)
 
 FMT = "%Y-%m-%dT%H:%M:%SZ"
@@ -31,28 +34,47 @@ def test_counts_and_schema():
     ds = generate_dataset(42)
     assert len(ds["candidates"]) == N_CANDIDATES == 300
     assert len(ds["jobs"]) == N_JOBS == 60
-    assert len(ds["applications"]) == N_APPLICATIONS == 1200
+    assert len(ds["outcomes"]) == N_APPLICATIONS == 1200
     assert set(ds["candidates"][0]) == {"candidate_id", "city", "years_exp", "raw_skills", "resume_text"}
     assert set(ds["jobs"][0]) == {"job_id", "title", "required_skills", "preferred_skills", "created_at"}
-    assert set(ds["applications"][0]) == {"candidate_id", "job_id", "applied_at", "shortlisted"}
+    assert set(ds["outcomes"][0]) == {"candidate_id", "job_id", "applied_at", "shortlisted"}
 
 
 def test_referential_integrity_and_unique_pairs():
     ds = generate_dataset(42)
     cids = {c["candidate_id"] for c in ds["candidates"]}
     jids = {j["job_id"] for j in ds["jobs"]}
-    pairs = [(a["candidate_id"], a["job_id"]) for a in ds["applications"]]
+    pairs = [(a["candidate_id"], a["job_id"]) for a in ds["outcomes"]]
     assert all(c in cids and j in jids for c, j in pairs)
     assert len(set(pairs)) == len(pairs)
-    assert {a["shortlisted"] for a in ds["applications"]} == {0, 1}
+    assert {a["shortlisted"] for a in ds["outcomes"]} == {0, 1}
 
 
 def test_timestamps_span_six_months_and_follow_job_creation():
     ds = generate_dataset(42)
     created = {j["job_id"]: datetime.strptime(j["created_at"], FMT) for j in ds["jobs"]}
-    times = [datetime.strptime(a["applied_at"], FMT) for a in ds["applications"]]
+    times = [datetime.strptime(a["applied_at"], FMT) for a in ds["outcomes"]]
     assert (max(times) - min(times)).days >= 150
-    assert all(datetime.strptime(a["applied_at"], FMT) >= created[a["job_id"]] for a in ds["applications"])
+    assert all(datetime.strptime(a["applied_at"], FMT) >= created[a["job_id"]] for a in ds["outcomes"])
+
+
+def test_timestamps_are_inside_requested_window():
+    ds = generate_dataset(42)
+    created = {j["job_id"]: datetime.strptime(j["created_at"], FMT) for j in ds["jobs"]}
+    assert all(WINDOW_START <= dt <= JOB_WINDOW_END for dt in created.values())
+    for application in ds["outcomes"]:
+        applied = datetime.strptime(application["applied_at"], FMT)
+        assert WINDOW_START <= applied <= WINDOW_END
+        assert applied >= created[application["job_id"]]
+
+
+def test_golden_hashes():
+    golden_path = Path(__file__).with_name("golden_hashes.json")
+    golden = json.loads(golden_path.read_text(encoding="utf-8"))
+    ds = generate_dataset(42)
+    actual = {name: hashlib.sha256(to_jsonl(records).encode()).hexdigest()
+              for name, records in ds.items()}
+    assert actual == golden
 
 
 def test_messiness_present():
